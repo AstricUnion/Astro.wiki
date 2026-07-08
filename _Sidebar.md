@@ -1,9 +1,9 @@
 # 📁 Pages of Astro wiki
 * [🏠 Home](./Home)
 
-## 🤖 Units
+### 🤖 Units
 * [🪖 AstroTrooper](./AstroTrooper)
 
-## 🛠️ Developing Astro
+### 🛠️ Developing Astro
 > This pages is WIP - work in progress
 
