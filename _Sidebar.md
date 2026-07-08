@@ -1,12 +1,9 @@
 ## 📁 Pages of Astro wiki
 ### [🏠 Home](./Home)
 
-<details>
-<summary>📋 Overview</summary>
+* 📋 Overview
+ - [🪖 AstroTrooper](./AstroTrooper)
 
-- [🪖 AstroTrooper](./Units/AstroTrooper)
-
-</details>
 
 <details>
 <summary>🛠️ Developing Astro</summary>

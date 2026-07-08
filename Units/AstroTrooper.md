@@ -12,10 +12,10 @@ Copy code in StarfallEx editor and paste chip
 require("astrotrooper")
 ```
 > [!IMPORTANT]
-> You may need the following server permissions:
-> `sf_props_burstmax 4` or more
-> `sf_props_max 4` or `sf_props_max -1`
-> `sf_timebuffer 0.005` or more
+> You may need the following server permissions:  
+> `sf_props_burstmax 4` or more  
+> `sf_props_max 4` or `sf_props_max -1`  
+> `sf_timebuffer 0.005` or more  
 
 ## ⌨️ **Controls**
 
@@ -43,4 +43,4 @@ Can pass through walls
 
 ***
 
-AstroTrooper, designed by Ratyuha
+`AstroTrooper, designed by Ratyuha`
