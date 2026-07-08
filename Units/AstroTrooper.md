@@ -17,6 +17,12 @@ require("astrotrooper")
 > `sf_props_max 4` or `sf_props_max -1`  
 > `sf_timebuffer 0.005` or more  
 
+> [!TIP]
+> This chip can bypass some permissions with [WireMod](https://github.com/wiremod/wire)
+> It will be default, if you have permissions:
+> `entities.applyDamage`
+> `game.blastDamage`
+
 ## ⌨️ **Controls**
 
 * WASD - Movement
