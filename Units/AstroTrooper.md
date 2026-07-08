@@ -1,12 +1,12 @@
 # 🪖 **Astro Trooper**
 
-## 💡 **Information**
+![Map: gm_asheville. AstroTrooper in-game](https://github.com/AstricUnion/Astro/raw/main/assets/astrotrooper.jpg?raw=true)
 
 **Astro Trooper** — a small soldier who excels in combat in confined spaces! It's armament includes 2 plasma weapons with the ability to use a WARP-Dash.
 
 ## 🎞️ **How to use it in game?**
 
-Copy code in StarfallEx editor and paste chip  
+Copy code in [🌟 StarfallEx](https://github.com/thegrb93/StarfallEx) editor and paste chip  
 ```lua
 --@include https://github.com/AstricUnion/Astro/releases/download/test/astrotrooper.lua as astrotrooper
 require("astrotrooper")
@@ -18,9 +18,9 @@ require("astrotrooper")
 > `sf_timebuffer 0.005` or more  
 
 > [!TIP]
-> This chip can bypass some permissions with [WireMod](https://github.com/wiremod/wire)
-> It will be default, if you have permissions:
-> `entities.applyDamage`
+> This chip can bypass some permissions with [WireMod](https://github.com/wiremod/wire)  
+> It will be default, if you have permissions:  
+> `entities.applyDamage`  
 > `game.blastDamage`
 
 ## ⌨️ **Controls**
@@ -28,20 +28,20 @@ require("astrotrooper")
 * WASD - Movement
 * Shift and Space - Move Down or Up
 * CTRL - Sprint
-* LMB - Blasters fire
-* RMB - WARP-Dash. The longer press - the farther dash
+* LMB - [🔫 Blasters](#blasters) fire
+* RMB - [✨ WARP-Dash](#warp-dash). The longer press - the farther dash
 
 ## 🪄 **Features**
 
 **AstroTrooper** has 1000 HP
 
-### Blasters
+### 🔫 Blasters
 
 There's two **blasters**, every has 4 ammo and projectile 60 damage  
 Every blaster has 400 HP  
 Blaster can be used after destroying, by E
 
-### WARP-Dash
+### ✨ WARP-Dash
 
 Every tick deals by 25 damage to all targets towards dash  
 The distance is between 2000 and 4000 units and is controlled by the duration of the press  
