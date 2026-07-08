@@ -44,7 +44,7 @@ Blaster can be used after destroying, by E
 <details>
 <summary>Demo</summary>
 
-![Blasters in-game](https://github.com/AstricUnion/AstroBots/blob/main/assets/astrotrooper/blaster.gif?raw=true)
+![Blasters in-game](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/blaster.gif?raw=true)
 
 </details>
 
@@ -57,7 +57,7 @@ Can pass through walls
 <details>
 <summary>Demo</summary>
 
-![WARP-Dash in-game](https://github.com/AstricUnion/AstroBots/blob/main/assets/astrotrooper/dash.gif?raw=true)
+![WARP-Dash in-game](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/dash.gif?raw=true)
 
 </details>
 
