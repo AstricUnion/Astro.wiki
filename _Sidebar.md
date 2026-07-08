@@ -1,5 +1,4 @@
-# 📁 Pages of Astro wiki
-* [🏠 Home](./Home)
+# [🏠 Home of Astro wiki](./Home)
 
 ### 🤖 Units
 * [🪖 AstroTrooper](./AstroTrooper)
