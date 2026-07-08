@@ -4,7 +4,6 @@
 ## 🤖 Units
 #### [🪖 AstroTrooper](./AstroTrooper)
 
-<details>
-<summary>🛠️ Developing Astro</summary>
+## 🛠️ Developing Astro
+> This pages is WIP - work in progress
 
-</details>
