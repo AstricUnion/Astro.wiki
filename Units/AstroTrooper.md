@@ -1,0 +1,46 @@
+# 🪖 **Astro Trooper**
+
+## 💡 **Information**
+
+**Astro Trooper** — a small soldier who excels in combat in confined spaces! It's armament includes 2 plasma weapons with the ability to use a WARP-Dash.
+
+## 🎞️ **How to use it in game?**
+
+Copy code in StarfallEx editor and paste chip  
+```lua
+--@include https://github.com/AstricUnion/Astro/releases/download/test/astrotrooper.lua as astrotrooper
+require("astrotrooper")
+```
+> [!IMPORTANT]
+> You may need the following server permissions:
+> `sf_props_burstmax 4` or more
+> `sf_props_max 4` or `sf_props_max -1`
+> `sf_timebuffer 0.005` or more
+
+## ⌨️ **Controls**
+
+* WASD - Movement
+* Shift and Space - Move Down or Up
+* CTRL - Sprint
+* LMB - Blasters fire
+* RMB - WARP-Dash. The longer press - the farther dash
+
+## 🪄 **Features**
+
+**AstroTrooper** has 1000 HP
+
+### Blasters
+
+There's two **blasters**, every has 4 ammo and projectile 60 damage  
+Every blaster has 400 HP  
+Blaster can be used after destroying, by E
+
+### WARP-Dash
+
+Every tick deals by 25 damage to all targets towards dash  
+The distance is between 2000 and 4000 units and is controlled by the duration of the press  
+Can pass through walls
+
+***
+
+AstroTrooper, designed by Ratyuha
