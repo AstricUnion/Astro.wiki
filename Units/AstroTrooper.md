@@ -41,12 +41,8 @@ There's two **blasters**, every has 4 ammo and projectile 60 damage
 Every blaster has 400 HP  
 Blaster can be used after destroying, by E
 
-<details>
-<summary>Demo</summary>
-
+#### Demo
 ![Blasters in-game](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/blaster.gif?raw=true)
-
-</details>
 
 ### ✨ WARP-Dash
 
@@ -54,13 +50,9 @@ Every tick deals by 25 damage to all targets towards dash
 The distance is between 2000 and 4000 units and is controlled by the duration of the press  
 Can pass through walls
 
-<details>
-<summary>Demo</summary>
-
+#### Demo
 ![WARP-Dash in-game](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/dash.gif?raw=true)
 ![WARP-Dash in-game from thirdperson](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/dash_thirdperson.gif?raw=true)
-
-</details>
 
 ***
 
