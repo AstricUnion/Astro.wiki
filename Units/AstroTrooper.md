@@ -58,6 +58,7 @@ Can pass through walls
 <summary>Demo</summary>
 
 ![WARP-Dash in-game](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/dash.gif?raw=true)
+![WARP-Dash in-game from thirdperson](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/dash_thirdperson.gif?raw=true)
 
 </details>
 
