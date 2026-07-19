@@ -1,6 +1,6 @@
 # 🪖 **Astro Trooper**
 
-![Map: gm_asheville. AstroTrooper in-game](https://github.com/AstricUnion/Astro/raw/main/assets/astrotrooper/poster.jpg?raw=true)
+![Map: gm_asheville. AstroTrooper in-game](assets/astrotrooper/poster.jpg)
 
 **Astro Trooper** — a small soldier who excels in combat in confined spaces! It's armament includes 2 plasma weapons with the ability to use a WARP-Dash.
 
@@ -42,7 +42,7 @@ Every blaster has 400 HP
 Blaster can be used after destroying, by E
 
 #### Demo
-![Blasters in-game](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/blaster.gif?raw=true)
+![Blasters in-game](assets/astrotrooper/blaster.gif)
 
 ### ✨ WARP-Dash
 
@@ -51,8 +51,8 @@ The distance is between 2000 and 4000 units and is controlled by the duration of
 Can pass through walls
 
 #### Demo
-![WARP-Dash in-game](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/dash.gif?raw=true)
-![WARP-Dash in-game from thirdperson](https://github.com/AstricUnion/Astro/blob/main/assets/astrotrooper/dash_thirdperson.gif?raw=true)
+![WARP-Dash in-game](assets/astrotrooper/dash.gif)
+![WARP-Dash in-game from thirdperson](assets/astrotrooper/dash_thirdperson.gif)
 
 ***
 
