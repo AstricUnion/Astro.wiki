@@ -53,7 +53,7 @@ Right hand swings with very sharp **claws**
 Deals 600 damage. Claws will heal you for 15% of damage  
 
 #### Demo
-![Claws in-game](assets/astroscout/claws.gif)
+![Claws in-game](assets/astroscout/swing.gif)
 
 ### 🛡️ Block
 
