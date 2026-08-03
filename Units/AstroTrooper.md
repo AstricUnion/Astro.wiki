@@ -8,7 +8,7 @@
 
 Copy code in [🌟 StarfallEx](https://github.com/thegrb93/StarfallEx) editor and paste chip  
 ```lua
---@include https://github.com/AstricUnion/Astro/releases/download/test/astrotrooper.lua as astrotrooper
+--@include https://github.com/AstricUnion/Astro/releases/download/1.0.0/astrotrooper.lua as astrotrooper
 require("astrotrooper")
 ```
 > [!IMPORTANT]
@@ -47,7 +47,7 @@ Blaster can be used after destroying, by E
 ### ✨ WARP-Dash
 
 Every tick deals by 25 damage to all targets towards dash  
-The distance is between 2000 and 4000 units and is controlled by the duration of the press  
+The distance is between 4000 and 6000 units and is controlled by the duration of the press  
 Can pass through walls
 
 #### Demo
