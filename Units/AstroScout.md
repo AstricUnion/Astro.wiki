@@ -87,7 +87,3 @@ Berserk gives you multipliers to *damage* (150%), *speed* (120%) and *attack rad
 #### Demo
 ![Berserk in-game](assets/astroscout/berserk.gif)
 
-
-***
-
-`AstroScout, designed by Ratyuha`

@@ -53,7 +53,3 @@ Can pass through walls
 #### Demo
 ![WARP-Dash in-game](assets/astrotrooper/dash.gif)
 ![WARP-Dash in-game from thirdperson](assets/astrotrooper/dash_thirdperson.gif)
-
-***
-
-`AstroTrooper, designed by Ratyuha`
