@@ -22,9 +22,9 @@ We are not trying to get famous using someone else's work, we just saw some cool
 
 And it turns out that the author of the idea decided not just to kill our development, but also to appropriate it for himself. So what does that mean — now anyone can appropriate other people’s developments just by having a few people on their side?
 
-![Lie](assets/wemadethem/en/TrueAstroComment.png)
-
 - ###### Translated from Russian; you can find the original here: ...
+
+![Lie](assets/wemadethem/en/TrueAstroComment.png)
 
 [**About how he "made" Astro Scout**](https://imgur.com/gallery/90gpFmm)
 
@@ -33,9 +33,9 @@ You can’t create something and hide it, and then do a dirty deed through third
 
 There is **no** way to reach an agreement, given how they impose conditions on us and cut us off in the middle of a conversation, while dismissing our concerns by saying, “no, these aren’t our people - they’re just ordinary folks - and you’ll be facing complaints from them until the very end.” We could have fulfilled part of the contract long ago and moved on, but I guess it wasn’t meant to be.
 
-![There is no way to reach an agreement](assets/wemadethem/en/Agreement.png)
-
 - ###### Translated from Russian; you can find the original here: ...
+
+![There is no way to reach an agreement](assets/wemadethem/en/Agreement.png)
 
 And I already know that nothing will change after this. But it might give an average person an idea of what a frightened and selfish person is hiding behind the avatar of a cool and universally desired robot.
 
