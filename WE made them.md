@@ -24,7 +24,7 @@ And it turns out that the author of the idea decided not just to kill our develo
 
 ![Lie](assets/wemadethem/en/TrueAstroComment.png)
 
-###### Translated from Russian; you can find the original here: ...
+- ###### Translated from Russian; you can find the original here: ...
 
 [**About how he "made" Astro Scout**](https://imgur.com/gallery/90gpFmm)
 
@@ -35,7 +35,7 @@ There is **no** way to reach an agreement, given how they impose conditions on u
 
 ![There is no way to reach an agreement](assets/wemadethem/en/Agreement.png)
 
-###### Translated from Russian; you can find the original here: ...
+- ###### Translated from Russian; you can find the original here: ...
 
 And I already know that nothing will change after this. But it might give an average person an idea of what a frightened and selfish person is hiding behind the avatar of a cool and universally desired robot.
 
