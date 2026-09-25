@@ -23,53 +23,57 @@ We are not trying to get famous using someone else's work, we just saw some cool
 And it turns out that the author of the idea decided not just to kill our development, but also to appropriate it for himself. So what does that mean — now anyone can appropriate other people’s developments just by having a few people on their side?
 
 ![Lie](assets/wemadethem/en/TrueAstroComment.png)
-(Translated from Russian; you can find the original here: ...)
-[About how he "made" Astro Scout](https://imgur.com/gallery/90gpFmm)
 
-# A bit about development 
-## The very first Astro (early summer 2025)
-![](assets/wemadethem/FirstInterceptor.png)
-![](assets/wemadethem/SecondUFO.png)
+###### Translated from Russian; you can find the original here: ...
 
-## Archived AstroInterceptor (20.08.2025)
-![](assets/wemadethem/AstroBotsInterceptor.png)
-At that moment he already had the groundwork for future units (AstroTrooper, AstroScout)
-![](assets/wemadethem/OldHUD.png)
-## Unrealized idea: holo editor
-![](assets/wemadethem/HoloEditor.png)
-## AstroScout, animations WIP (24.09.2025)
-![](assets/wemadethem/AnimationFail1.png)
-![](assets/wemadethem/AnimationFail2.png)
+[**About how he "made" Astro Scout**](https://imgur.com/gallery/90gpFmm)
 
-## Attempts to make AstroScout's laser
-![](assets/wemadethem/Laser1.png)
-![](assets/wemadethem/Laser2.png)
-
-## Revival, AstroScout in Blender (12.07.2026)
-After the revival of AstricUnion, we started doing everything much better and more interesting. This is AstroScout in the Blender program, ready for animation.
-![](assets/wemadethem/BlenderScout.png)
-## HUD development 
-### Old design (AstroBots)
-![](assets/wemadethem/OldHudDesign.png)
-
-### New design 
-![](assets/wemadethem/ProgressBarSections.png)
-![](assets/wemadethem/ProgressBarVariants.png)
-Previously, there were arcs around the sight, and the sight itself was dynamic and changed depending on the movement speed.
-![](assets/wemadethem/WhiteHud.png)
-
-## AstroStriker and new animation engine
-![](assets/wemadethem/NewAnimationEngine.png)
 # Competition must be fair.
 You can’t create something and hide it, and then do a dirty deed through third parties. You need to **come out and compete properly**. Or be honest and admit in person that you don’t want others to do what you’re doing.
 
 There is **no** way to reach an agreement, given how they impose conditions on us and cut us off in the middle of a conversation, while dismissing our concerns by saying, “no, these aren’t our people - they’re just ordinary folks - and you’ll be facing complaints from them until the very end.” We could have fulfilled part of the contract long ago and moved on, but I guess it wasn’t meant to be.
 
-![](assets/wemadethem/Soklanovci.png)
-(Translated from Russian; you can find the original here: ...)
+![There is no way to reach an agreement](assets/wemadethem/en/Agreement.png)
+
+###### Translated from Russian; you can find the original here: ...
 
 And I already know that nothing will change after this. But it might give an average person an idea of what a frightened and selfish person is hiding behind the avatar of a cool and universally desired robot.
 
+
+# A bit about development history
+## The very first Astro (early summer 2025)
+![First AstroInterceptor](assets/wemadethem/FirstInterceptor.png)
+![Second UFO model](assets/wemadethem/SecondUFO.png)
+
+## Archived AstroInterceptor (20.08.2025)
+![Archived AstroInterceptor](assets/wemadethem/AstroBotsInterceptor.png)
+At that moment he already had the groundwork for future units (AstroTrooper, AstroScout)
+![Old HUD design, at AstroInterceptor](assets/wemadethem/OldHUD.png)
+## Unrealized idea: holo editor
+![HoloEditor in test](assets/wemadethem/HoloEditor.png)
+## AstroScout, animations WIP (24.09.2025)
+![Animation fail](assets/wemadethem/AnimationFail1.png)
+![Rig fail](assets/wemadethem/AnimationFail2.png)
+
+## Attempts to make AstroScout's laser
+![Laser test](assets/wemadethem/Laser1.png)
+![Fail with laser](assets/wemadethem/Laser2.png)
+
+## Revival, AstroScout in Blender (12.07.2026)
+After the revival of AstricUnion, we started doing everything much better and more interesting. This is AstroScout in the Blender program, ready for animation.
+![AstroScout in Blender, ready to animation](assets/wemadethem/BlenderScout.png)
+## HUD development 
+### Old design (AstroBots)
+![Old HUD design, at AstroTrooper](assets/wemadethem/OldHudDesign.png)
+
+### New design 
+![Progress bar with sections](assets/wemadethem/ProgressBarSections.png)
+![Variants of solid progress bar](assets/wemadethem/ProgressBarVariants.png)
+Previously, there were arcs around the sight, and the sight itself was dynamic and changed depending on the movement speed.
+![White version of HUD](assets/wemadethem/WhiteHud.png)
+
+## AstroStriker and new animation engine
+![New animation engine, failed to made rig, but it works](assets/wemadethem/NewAnimationEngine.png)
 
 ***
 # Thank you for reading
