@@ -33,7 +33,7 @@ You can’t create something and hide it, and then do a dirty deed through third
 
 There is **no** way to reach an agreement, given how they impose conditions on us and cut us off in the middle of a conversation, while dismissing our concerns by saying, “no, these aren’t our people - they’re just ordinary folks - and you’ll be facing complaints from them until the very end.” We could have fulfilled part of the contract long ago and moved on, but I guess it wasn’t meant to be.
 
-- ###### Translated from Russian; you can find the original here: [here](https://github.com/AstricUnion/Astro/wiki/assets/wemadethem/ru/TrueAstroComment.png)
+- ###### Translated from Russian; you can find the original here: [here](https://github.com/AstricUnion/Astro/wiki/assets/wemadethem/ru/Agreement.png)
 
 ![There is no way to reach an agreement](assets/wemadethem/en/Agreement.png)
 
